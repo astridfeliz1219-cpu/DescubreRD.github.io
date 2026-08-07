@@ -1,0 +1,110 @@
+<!doctype html>
+<html>
+<head>
+<meta charset="utf-8">
+<title>Formulario DescubreRD</title>
+<link rel="stylesheet" href="formulario.css" type="text/css">
+</head>
+
+<body><div id="contenedor">
+
+<header>
+        <a href="FINALEXAM.html">
+            <button class="boton2">ATRAS</button>
+        </a>
+    
+        <img src="https://github.com/astridfeliz1219-cpu/mis-imagenes/blob/main/logo%20mejorado.png?raw=true" class="logo" alt="Logo">
+
+</header>
+
+<hr>
+
+
+<br><br>
+
+<section>
+
+<h2>Solicitud de Información Turística</h2>
+
+<form action="#" method="post">
+
+<fieldset>
+
+<legend>Datos Personales</legend>
+
+<label for="nombre">Nombre completo:</label><br>
+<input type="text" id="nombre" required><br><br>
+
+<label for="telefono">Teléfono:</label><br>
+<input type="tel" id="telefono" required><br><br>
+
+<label for="correo">Correo electrónico:</label><br>
+<input type="email" id="correo" required><br><br>
+
+<label for="pais">País de procedencia:</label><br>
+<input type="text" id="pais" required>
+
+</fieldset>
+
+<br>
+
+<fieldset>
+
+<legend>Información del Viaje</legend>
+
+<label for="destino">Destino de interés:</label><br>
+
+<select id="destino">
+
+<option>Punta Cana</option>
+<option>Samaná</option>
+<option>Puerto Plata</option>
+<option>La Romana</option>
+<option>Jarabacoa</option>
+
+</select>
+
+<br><br>
+
+<label>Tipo de turismo:</label><br>
+
+<input type="radio" name="tipo"> Playa<br>
+
+<input type="radio" name="tipo"> Ecoturismo<br>
+
+<input type="radio" name="tipo"> Cultural<br>
+
+<input type="radio" name="tipo"> Aventura
+
+</fieldset>
+
+<br>
+
+<fieldset>
+
+<legend>Solicitud</legend>
+
+<label for="mensaje">¿Qué información desea recibir?</label><br>
+
+<textarea id="mensaje" rows="5" cols="40"></textarea>
+
+<br><br>
+
+<input type="checkbox" required>
+
+Acepto recibir información turística por correo electrónico.
+
+</fieldset>
+
+<br>
+
+<input type="submit" value="Enviar">
+
+<input type="reset" value="Limpiar">
+
+</form>
+
+</section>
+</div>
+</body>
+</html>
